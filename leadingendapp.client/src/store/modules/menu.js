@@ -1,77 +1,71 @@
 import { defineStore } from 'pinia'
-import { getRouters } from '@/api/menu' // 后端获取菜单接口
-import { constantRoutes } from '@/router'
+import { getRouters } from '@/api/menu'
 import Layout from '@/layout/index.vue'
 
-// 后端数据 → 前端路由 转换
-function loadComponent(component) {
-  // 低代码核心：如果后端没指定组件 → 使用通用CRUD组件
-  if (!component) {
-    return import('@/components/Common/ListTemplate.vue')
+// 组件加载：无指定组件 → 使用低代码通用列表模板
+const loadComponent = (componentPath) => {
+  if (!componentPath) {
+    return () => import('@/components/Common/ListTemplate.vue')
   }
-  // 有指定组件 → 加载对应页面
-  return import(`@/views/${component}.vue`)
+  return () => import(`@/views/${componentPath}.vue`)
 }
 
-// 把后端菜单 转成 前端路由
-export function filterAsyncRoutes(menus) {
+// 后端菜单数据 转为 Vue 路由规则
+export function filterAsyncRoutes(menuList) {
   const res = []
-  menus.forEach(menu => {
+  menuList.forEach(menu => {
     const route = {
       path: menu.path,
-      component: menu.parentId === 0 ? Layout : undefined, // 一级菜单使用布局
-      name: menu.path.charAt(0).toUpperCase() + menu.path.slice(1),
+      name: menu.path.replace(/\//g, ''),
       meta: {
         title: menu.menuName,
         icon: menu.icon,
-        perms: menu.perms // 权限标识
-      },
-      children: []
+        perms: menu.perms
+      }
     }
 
-    // 动态加载组件（低代码核心）
-    if (menu.component || !menu.children?.length) {
+    // 一级菜单挂载布局组件
+    if (menu.parentId === 0) {
+      route.component = Layout
+      route.children = []
+      // 子路由
+      const childRoute = {
+        path: '',
+        component: loadComponent(menu.component),
+        meta: route.meta
+      }
+      route.children.push(childRoute)
+    } else {
       route.component = loadComponent(menu.component)
     }
 
-    // 递归处理子菜单
+    // 递归子菜单
     if (menu.children && menu.children.length) {
       route.children = filterAsyncRoutes(menu.children)
     }
-
     res.push(route)
   })
   return res
 }
 
-const useMenuStore = defineStore('menu', {
+export const useMenuStore = defineStore('menu', {
   state: () => ({
-    routes: [], // 全部路由
-    sidebarRoutes: [] // 侧边栏菜单
+    routes: [],
+    sidebarRoutes: []
   }),
-
   actions: {
-    // 获取后端菜单 + 生成动态路由
+    // 生成动态路由
     async generateRoutes() {
-      // 1. 请求后端菜单
-      const { data } = await getRouters()
-
-      // 2. 转成Vue路由格式
-      const asyncRoutes = filterAsyncRoutes(data)
-
-      // 3. 合并静态+动态路由
-      this.routes = constantRoutes.concat(asyncRoutes)
+      const res = await getRouters()
+      const asyncRoutes = filterAsyncRoutes(res.data)
       this.sidebarRoutes = asyncRoutes
-
+      this.routes = asyncRoutes
       return asyncRoutes
     },
-
-    // 清空路由（退出登录）
-    setRoutes(routes) {
-      this.routes = routes
-      this.sidebarRoutes = routes
+    // 清空路由
+    clearRoutes() {
+      this.routes = []
+      this.sidebarRoutes = []
     }
   }
 })
-
-export default useMenuStore

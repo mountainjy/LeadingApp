@@ -8,10 +8,13 @@ import * as ElementPlusIconsVue from '@element-plus/icons-vue'
 
 // 路由守卫（必须在挂载前引入）
 import './permission'
+// 全局样式
+import '@/assets/styles/reset.scss'
+import '@/assets/styles/global.scss'
 
 const app = createApp(App)
 
-// 全局注册Element Plus图标
+// 全局注册 Element Plus 所有图标
 for (const [key, component] of Object.entries(ElementPlusIconsVue)) {
   app.component(key, component)
 }

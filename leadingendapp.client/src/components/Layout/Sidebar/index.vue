@@ -1,24 +1,21 @@
 <template>
-  <el-scrollbar>
-    <el-menu :default-active="activeMenu"
-             mode="vertical"
-             theme="dark">
-      <sidebar-item v-for="route in routes"
-                    :key="route.path"
-                    :item="route" />
+  <el-scrollbar style="height: 100%">
+    <el-menu mode="vertical"
+             theme="dark"
+             :default-active="$route.path"
+             router>
+      <SidebarItem v-for="item in routes"
+                   :key="item.path"
+                   :item="item" />
     </el-menu>
   </el-scrollbar>
 </template>
 
 <script setup>
-import { computed } from 'vue'
-import { useRoute } from 'vue-router'
-import useMenuStore from '@/store/modules/menu'
-import SidebarItem from './SidebarItem.vue'
+  import { computed } from 'vue'
+  import { useMenuStore } from '@/store/modules/menu'
+  import SidebarItem from './SidebarItem.vue'
 
-const route = useRoute()
-const menuStore = useMenuStore()
-
-const routes = computed(() => menuStore.sidebarRoutes)
-const activeMenu = computed(() => route.path)
+  const menuStore = useMenuStore()
+  const routes = computed(() => menuStore.sidebarRoutes)
 </script>

@@ -1,37 +1,51 @@
 import axios from 'axios'
 import { ElMessage } from 'element-plus'
-import useUserStore from '@/store/modules/user'
+import { getToken, clearStorage } from '@/utils/storage'
+import router from '@/router'
 
 const service = axios.create({
   baseURL: import.meta.env.VITE_API_BASE_URL,
   timeout: 10000
 })
 
-// 请求拦截器：附加Token
+// 请求拦截器
 service.interceptors.request.use(
-  config => {
-    const userStore = useUserStore()
-    if (userStore.token) {
-      config.headers.Authorization = `Bearer ${userStore.token}`
+  (config) => {
+    const token = getToken()
+    if (token) {
+      config.headers.Authorization = `Bearer ${token}`
     }
     return config
   },
-  error => Promise.reject(error)
+  (error) => Promise.reject(error)
 )
 
-// 响应拦截器：统一错误处理、权限拦截
+// 响应拦截器
 service.interceptors.response.use(
-  res => res.data,
-  error => {
+  (res) => {
+    return res.data
+  },
+  (error) => {
     const { response } = error
-    if (response?.status === 403) {
-      ElMessage.error('权限不足，禁止访问')
-    } else if (response?.status === 401) {
-      ElMessage.warning('登录已失效，请重新登录')
-      const userStore = useUserStore()
-      userStore.logout()
-    } else {
-      ElMessage.error('请求异常')
+    if (!response) {
+      ElMessage.error('网络异常，请检查网络')
+      return Promise.reject(error)
+    }
+
+    switch (response.status) {
+      case 401:
+        ElMessage.warning('登录已失效，请重新登录')
+        clearStorage()
+        router.push('/login')
+        break
+      case 403:
+        ElMessage.error('权限不足，禁止操作')
+        break
+      case 500:
+        ElMessage.error('服务器异常')
+        break
+      default:
+        ElMessage.error('请求失败')
     }
     return Promise.reject(error)
   }

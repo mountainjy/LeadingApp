@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj": {}
+    "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj": {}
   },
   "projects": {
-    "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj": {
+    "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj",
+        "projectUniqueName": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj",
         "projectName": "LeadingEndApp.Server",
-        "projectPath": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj",
+        "projectPath": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj",
         "packagesPath": "C:\\Users\\WA-ivan.jy.wu\\.nuget\\packages\\",
-        "outputPath": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingEndApp.Server\\obj\\",
+        "outputPath": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages",
@@ -55,10 +55,6 @@
               "target": "Package",
               "version": "[9.0.17, )"
             },
-            "Microsoft.AspNetCore.OpenApi": {
-              "target": "Package",
-              "version": "[9.0.16, )"
-            },
             "Microsoft.AspNetCore.SpaProxy": {
               "target": "Package",
               "version": "[9.*-*, )"
@@ -66,6 +62,26 @@
             "Microsoft.Data.SqlClient": {
               "target": "Package",
               "version": "[7.0.1, )"
+            },
+            "Microsoft.OpenApi": {
+              "target": "Package",
+              "version": "[3.7.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[10.2.1, )"
+            },
+            "Swashbuckle.AspNetCore.Swagger": {
+              "target": "Package",
+              "version": "[10.2.1, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerGen": {
+              "target": "Package",
+              "version": "[10.2.1, )"
+            },
+            "Swashbuckle.AspNetCore.SwaggerUI": {
+              "target": "Package",
+              "version": "[10.2.1, )"
             }
           },
           "imports": [

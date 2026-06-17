@@ -1,1 +1,2 @@
 D:\G\Projects\LCAP\LeadingEndApp\leadingendapp.client\obj\Debug\leadingendapp.client.esproj.CoreCompileInputs.cache
+D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\leadingendapp.client\obj\Debug\leadingendapp.client.esproj.CoreCompileInputs.cache

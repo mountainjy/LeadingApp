@@ -1,9 +1,9 @@
 import request from './request'
 
-// 获取当前用户动态菜单/路由
+// 获取当前用户路由菜单
 export function getRouters() {
   return request({
-    url: '/api/Menu/getRouters',
+    url: '/Menu/getRouters',
     method: 'get'
   })
 }

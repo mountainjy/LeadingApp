@@ -1,8 +1,7 @@
 <template>
-  <div v-if="!item.hidden">
-    <!-- 子菜单 -->
-    <el-sub-menu v-if="item.children && item.children.length"
-                 :index="item.path">
+  <div>
+    <!-- 多级子菜单 -->
+    <el-sub-menu v-if="item.children && item.children.length" :index="item.path">
       <template #title>
         <el-icon><component :is="item.meta.icon" /></el-icon>
         <span>{{ item.meta.title }}</span>
@@ -16,18 +15,15 @@
     <el-menu-item v-else :index="item.path">
       <el-icon><component :is="item.meta.icon" /></el-icon>
       <span>{{ item.meta.title }}</span>
-      <template #title @click="handleLink(item)" />
     </el-menu-item>
   </div>
 </template>
 
 <script setup>
-import { defineProps, h } from 'vue'
-import { useRouter } from 'vue-router'
-const props = defineProps({ item: { type: Object, required: true } })
-const router = useRouter()
-
-const handleLink = (item) => {
-  router.push(item.path)
-}
+  const props = defineProps({
+    item: {
+      type: Object,
+      required: true
+    }
+  })
 </script>

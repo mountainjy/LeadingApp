@@ -6,19 +6,17 @@ using System.Text;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 读取配置
-var config = builder.Configuration;
-var jwtSetting = config.GetSection("Jwt");
-var secretKey = Encoding.UTF8.GetBytes(jwtSetting["SecretKey"]!);
+// 1. 注册控制器
+builder.Services.AddControllers(options =>
+{
+    options.Filters.Add<PermissionFilter>(); // 全局权限过滤器
+});
 
-// 注册控制器
-builder.Services.AddControllers();
-
-// 注册Swagger接口文档
+// 2. Swagger
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// 注册跨域
+// 3. 跨域
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", policy =>
@@ -29,7 +27,9 @@ builder.Services.AddCors(options =>
     });
 });
 
-// 注册JWT认证
+// 4. JWT配置
+var jwtConfig = builder.Configuration.GetSection("Jwt");
+var secretKey = Encoding.UTF8.GetBytes(jwtConfig["SecretKey"]!);
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
     {
@@ -39,60 +39,30 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
             ValidateAudience = true,
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
-            ValidIssuer = jwtSetting["Issuer"],
-            ValidAudience = jwtSetting["Audience"],
+            ValidIssuer = jwtConfig["Issuer"],
+            ValidAudience = jwtConfig["Audience"],
             IssuerSigningKey = new SymmetricSecurityKey(secretKey)
         };
     });
 
-// 注册权限过滤器、存储过程工具类
-builder.Services.AddScoped<PermissionFilter>();
+// 5. 依赖注入
 builder.Services.AddScoped<SqlProcHelper>();
+builder.Services.AddScoped<JwtHelper>();
 builder.Services.AddHttpContextAccessor();
 
 var app = builder.Build();
 
-// 开发环境启用Swagger
+// 开发环境Swagger
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
     app.UseSwaggerUI();
 }
 
-app.UseCors("AllowAll");        // 跨域
-app.UseAuthentication();        // JWT认证
-app.UseAuthorization();         // 授权校验
-
-app.MapControllers();
-
-app.Run();
-/*
-var builder = WebApplication.CreateBuilder(args);
-
-// Add services to the container.
-
-builder.Services.AddControllers();
-// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-builder.Services.AddOpenApi();
-
-var app = builder.Build();
-
-app.UseDefaultFiles();
-app.MapStaticAssets();
-
-// Configure the HTTP request pipeline.
-if (app.Environment.IsDevelopment())
-{
-    app.MapOpenApi();
-}
-
-app.UseHttpsRedirection();
-
+app.UseCors("AllowAll");
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();
 
-app.MapFallbackToFile("/index.html");
-
 app.Run();
-*/

@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import Layout from '@/layout/index.vue' // 你的主布局（侧边栏+顶部）
+import Layout from '@/layout/index.vue'
 
-// 静态路由（不需要权限、每个人都能访问）
+// 静态路由（无需权限）
 export const constantRoutes = [
   {
     path: '/login',
@@ -15,24 +15,23 @@ export const constantRoutes = [
     children: [
       {
         path: 'dashboard',
-        component: () => import('@/views/dashboard/index.vue'),
         name: 'Dashboard',
-        meta: { title: '首页', icon: 'House', affix: true }
+        component: () => import('@/views/dashboard/index.vue'),
+        meta: { title: '首页', icon: 'House' }
       }
     ]
   }
 ]
 
-// 创建路由
 const router = createRouter({
-  history: createWebHistory(import.meta.env.VITE_APP_BASE_API),
-  routes: constantRoutes // 初始只放静态路由
+  history: createWebHistory(),
+  routes: constantRoutes
 })
 
-// 重置路由方法（退出登录时使用）
+// 重置路由（退出登录使用）
 export function resetRouter() {
   const newRouter = createRouter({
-    history: createWebHistory(import.meta.env.VITE_APP_BASE_API),
+    history: createWebHistory(),
     routes: constantRoutes
   })
   router.matcher = newRouter.matcher

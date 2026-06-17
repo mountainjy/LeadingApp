@@ -4,9 +4,13 @@ using Microsoft.AspNetCore.Mvc.Filters;
 
 namespace LeadingEndApp.Server.Filters
 {
+    /// <summary>
+    /// 全局权限校验过滤器
+    /// </summary>
     public class PermissionFilter : IActionFilter
     {
         private readonly IHttpContextAccessor _httpContextAccessor;
+
         public PermissionFilter(IHttpContextAccessor httpContextAccessor)
         {
             _httpContextAccessor = httpContextAccessor;
@@ -14,23 +18,32 @@ namespace LeadingEndApp.Server.Filters
 
         public void OnActionExecuting(ActionExecutingContext context)
         {
-            // 获取接口标记的权限码
+            // 获取当前接口标记的权限码
             var permAttr = context.ActionDescriptor.EndpointMetadata
-                .OfType<PermissionAttribute>().FirstOrDefault();
+                .OfType<PermissionAttribute>()
+                .FirstOrDefault();
+
+            // 无权限标记直接放行
             if (permAttr == null) return;
 
-            // 从JWT中获取当前用户权限集合
             var httpContext = _httpContextAccessor.HttpContext!;
-            var userPerms = httpContext.User.Claims.FirstOrDefault(c => c.Type == "Perms")?.Value ?? "";
-            var permList = userPerms.Split(',', StringSplitOptions.RemoveEmptyEntries);
+            // 从JWT获取用户权限集合
+            var permClaim = httpContext.User.Claims.FirstOrDefault(c => c.Type == "Perms");
+            if (permClaim == null)
+            {
+                context.Result = new JsonResult(ResultModel<object>.Unauthorized());
+                return;
+            }
 
-            // 后端强制校验权限
-            if (!permList.Contains(permAttr.PermCode))
+            var userPerms = permClaim.Value.Split(',', StringSplitOptions.RemoveEmptyEntries);
+            if (!userPerms.Contains(permAttr.PermCode))
             {
                 context.Result = new JsonResult(ResultModel<object>.NoPermission());
             }
         }
 
-        public void OnActionExecuted(ActionExecutedContext context) { }
+        public void OnActionExecuted(ActionExecutedContext context)
+        {
+        }
     }
 }
