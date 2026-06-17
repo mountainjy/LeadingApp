@@ -1,11 +1,13 @@
 <template>
   <div class="layout-wrap">
+    <!-- 左侧侧边栏 -->
     <div class="sidebar">
       <Sidebar />
     </div>
-    <div class="main-wrap">
-      <Header />
-      <div class="main-content">
+    <!-- 右侧主区域 -->
+    <div class="main-box">
+      <LayoutHeader />
+      <div class="page-content">
         <router-view />
       </div>
     </div>
@@ -13,30 +15,36 @@
 </template>
 
 <script setup>
-import Sidebar from '@/components/Layout/Sidebar/index.vue'
-import Header from '@/components/Layout/Header.vue'
+  defineOptions({
+    name: 'LayoutWrap'
+  })
+  // 引入布局内部子组件
+  import Sidebar from '@/components/Sidebar/index.vue'
+  import LayoutHeader from '@/components/Header.vue'
 </script>
 
-<style lang="scss">
+<style lang="scss" scoped>
   .layout-wrap {
     display: flex;
-    height: 100%;
+    height: 100vh;
+    overflow: hidden;
   }
 
   .sidebar {
     width: 220px;
-    background: #304156;
+    flex-shrink: 0;
   }
 
-  .main-wrap {
+  .main-box {
     flex: 1;
     display: flex;
     flex-direction: column;
     overflow: hidden;
   }
 
-  .main-content {
+  .page-content {
     flex: 1;
-    overflow: auto;
+    overflow-y: auto;
+    background: #f5f7fa;
   }
 </style>

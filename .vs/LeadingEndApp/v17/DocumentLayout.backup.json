@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\views\\dashboard\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\views\\dashboard\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\layout\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\layout\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\store\\modules\\menu.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\store\\modules\\menu.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\router\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\router\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\sidebar\\sidebaritem.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\sidebar\\sidebaritem.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\sidebar\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\sidebar\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\views\\login\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -15,28 +31,16 @@
       "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\common\\listtemplate.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\layout\\sidebar\\sidebaritem.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\layout\\sidebar\\sidebaritem.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\helloworld.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\helloworld.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\layout\\sidebar\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\layout\\sidebar\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\welcomeitem.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\welcomeitem.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\components\\layout\\header.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\components\\layout\\header.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\layout\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\layout\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\permission.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\permission.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\store\\modules\\menu.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\store\\modules\\menu.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\views\\dashboard\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\views\\dashboard\\index.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\store\\modules\\user.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -45,10 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\store\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
       "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\store\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\router\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\router\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\api\\role.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
@@ -87,24 +87,8 @@
       "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\utils\\storage.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\assets\\styles\\global.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\assets\\styles\\global.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\assets\\styles\\reset.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\assets\\styles\\reset.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\app.vue||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\src\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\src\\main.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|solutionrelative:leadingendapp.client\\vite.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A9B7ADC2-DD57-0B79-930C-AB416BA984E1}|leadingendapp.client\\leadingendapp.client.esproj|d:\\g\\projects\\lcap\\leadingendapp\\leadingapp\\leadingendapp.client\\.env.production||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -256,31 +240,109 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "index.vue",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\views\\dashboard\\index.vue",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\views\\dashboard\\index.vue",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\views\\dashboard\\index.vue",
-              "RelativeToolTip": "leadingendapp.client\\src\\views\\dashboard\\index.vue",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\layout\\index.vue",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\layout\\index.vue",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\layout\\index.vue",
+              "RelativeToolTip": "leadingendapp.client\\src\\layout\\index.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
-              "WhenOpened": "2026-06-17T03:51:08.301Z",
+              "WhenOpened": "2026-06-17T07:05:06.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "index.vue",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Sidebar\\index.vue",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\Sidebar\\index.vue",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Sidebar\\index.vue",
+              "RelativeToolTip": "leadingendapp.client\\src\\components\\Sidebar\\index.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-06-17T07:02:08.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SidebarItem.vue",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Sidebar\\SidebarItem.vue",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\Sidebar\\SidebarItem.vue",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Sidebar\\SidebarItem.vue",
+              "RelativeToolTip": "leadingendapp.client\\src\\components\\Sidebar\\SidebarItem.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-06-17T03:49:47.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "WelcomeItem.vue",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\WelcomeItem.vue",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\WelcomeItem.vue",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\WelcomeItem.vue",
+              "RelativeToolTip": "leadingendapp.client\\src\\components\\WelcomeItem.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-06-17T06:31:59.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "index.js",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\router\\index.js",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\router\\index.js",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\router\\index.js",
+              "RelativeToolTip": "leadingendapp.client\\src\\router\\index.js",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-17T03:47:15.507Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "menu.js",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\store\\modules\\menu.js",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\store\\modules\\menu.js",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\store\\modules\\menu.js",
+              "RelativeToolTip": "leadingendapp.client\\src\\store\\modules\\menu.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-06-17T03:48:14.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HelloWorld.vue",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\HelloWorld.vue",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\HelloWorld.vue",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\HelloWorld.vue",
+              "RelativeToolTip": "leadingendapp.client\\src\\components\\HelloWorld.vue",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-06-17T06:32:19.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "index.vue",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\views\\login\\index.vue",
               "RelativeDocumentMoniker": "leadingendapp.client\\src\\views\\login\\index.vue",
               "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\views\\login\\index.vue",
               "RelativeToolTip": "leadingendapp.client\\src\\views\\login\\index.vue",
-              "ViewState": "AgIAABEAAAAAAAAAAAAUwEcAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
               "WhenOpened": "2026-06-17T03:50:52.045Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "ListTemplate.vue",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Common\\ListTemplate.vue",
               "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\Common\\ListTemplate.vue",
@@ -293,72 +355,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "SidebarItem.vue",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Layout\\Sidebar\\SidebarItem.vue",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\Layout\\Sidebar\\SidebarItem.vue",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Layout\\Sidebar\\SidebarItem.vue",
-              "RelativeToolTip": "leadingendapp.client\\src\\components\\Layout\\Sidebar\\SidebarItem.vue",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
-              "WhenOpened": "2026-06-17T03:49:47.26Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "index.vue",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Layout\\Sidebar\\index.vue",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\Layout\\Sidebar\\index.vue",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Layout\\Sidebar\\index.vue",
-              "RelativeToolTip": "leadingendapp.client\\src\\components\\Layout\\Sidebar\\index.vue",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
-              "WhenOpened": "2026-06-17T03:49:29.915Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Header.vue",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Layout\\Header.vue",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\components\\Layout\\Header.vue",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\components\\Layout\\Header.vue",
-              "RelativeToolTip": "leadingendapp.client\\src\\components\\Layout\\Header.vue",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
-              "WhenOpened": "2026-06-17T03:49:14.28Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "permission.js",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\permission.js",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\permission.js",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\permission.js",
-              "RelativeToolTip": "leadingendapp.client\\src\\permission.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-17T03:48:32.027Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "menu.js",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\store\\modules\\menu.js",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\store\\modules\\menu.js",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\store\\modules\\menu.js",
-              "RelativeToolTip": "leadingendapp.client\\src\\store\\modules\\menu.js",
-              "ViewState": "AgIAABIAAAAAAAAAAAAmwEcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-17T03:48:14.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 9,
+              "Title": "index.vue",
+              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\views\\dashboard\\index.vue",
+              "RelativeDocumentMoniker": "leadingendapp.client\\src\\views\\dashboard\\index.vue",
+              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\views\\dashboard\\index.vue",
+              "RelativeToolTip": "leadingendapp.client\\src\\views\\dashboard\\index.vue",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
+              "WhenOpened": "2026-06-17T03:51:08.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "user.js",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\store\\modules\\user.js",
               "RelativeDocumentMoniker": "leadingendapp.client\\src\\store\\modules\\user.js",
@@ -371,7 +381,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "index.js",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\store\\index.js",
               "RelativeDocumentMoniker": "leadingendapp.client\\src\\store\\index.js",
@@ -380,19 +390,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
               "WhenOpened": "2026-06-17T03:47:39.793Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "index.js",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\router\\index.js",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\router\\index.js",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\router\\index.js",
-              "RelativeToolTip": "leadingendapp.client\\src\\router\\index.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-17T03:47:15.507Z",
               "EditorCaption": ""
             },
             {
@@ -462,19 +459,6 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "index.vue",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\layout\\index.vue",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\layout\\index.vue",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\layout\\index.vue",
-              "RelativeToolTip": "leadingendapp.client\\src\\layout\\index.vue",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003491|",
-              "WhenOpened": "2026-06-15T09:14:22.409Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 17,
               "Title": "file.js",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\utils\\file.js",
@@ -528,32 +512,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 21,
-              "Title": "global.css",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\assets\\styles\\global.css",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\assets\\styles\\global.css",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\assets\\styles\\global.css",
-              "RelativeToolTip": "leadingendapp.client\\src\\assets\\styles\\global.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-06-17T03:40:31.895Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "reset.css",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\assets\\styles\\reset.css",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\assets\\styles\\reset.css",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\assets\\styles\\reset.css",
-              "RelativeToolTip": "leadingendapp.client\\src\\assets\\styles\\reset.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-06-17T03:40:08.147Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
               "Title": "App.vue",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\App.vue",
               "RelativeDocumentMoniker": "leadingendapp.client\\src\\App.vue",
@@ -566,33 +524,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "main.js",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\main.js",
-              "RelativeDocumentMoniker": "leadingendapp.client\\src\\main.js",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\src\\main.js",
-              "RelativeToolTip": "leadingendapp.client\\src\\main.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-17T03:38:39.792Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "vite.config.js",
-              "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\vite.config.js",
-              "RelativeDocumentMoniker": "leadingendapp.client\\vite.config.js",
-              "ToolTip": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\vite.config.js",
-              "RelativeToolTip": "leadingendapp.client\\vite.config.js",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACsAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-06-16T05:50:53.662Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 22,
               "Title": ".env.production",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\.env.production",
               "RelativeDocumentMoniker": "leadingendapp.client\\.env.production",
@@ -605,7 +537,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 23,
               "Title": ".env.development",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\.env.development",
               "RelativeDocumentMoniker": "leadingendapp.client\\.env.development",
@@ -618,7 +550,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 24,
               "Title": ".gitignore",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\leadingendapp.client\\.gitignore",
               "RelativeDocumentMoniker": "leadingendapp.client\\.gitignore",
@@ -631,7 +563,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 32,
               "Title": "JwtHelper.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Helper\\JwtHelper.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Helper\\JwtHelper.cs",
@@ -644,7 +576,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 31,
               "Title": "PasswordHelper.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Helper\\PasswordHelper.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Helper\\PasswordHelper.cs",
@@ -657,7 +589,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 30,
               "Title": "SqlProcHelper.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Helper\\SqlProcHelper.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Helper\\SqlProcHelper.cs",
@@ -670,7 +602,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 26,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Program.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Program.cs",
@@ -683,7 +615,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 34,
               "Title": "CommonEnum.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Global\\Enum\\CommonEnum.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Global\\Enum\\CommonEnum.cs",
@@ -696,7 +628,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 29,
               "Title": "PageModel.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Models\\PageModel.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Models\\PageModel.cs",
@@ -709,7 +641,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 25,
               "Title": "LeadingEndApp.Server",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\LeadingEndApp.Server.csproj",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\LeadingEndApp.Server.csproj",
@@ -722,7 +654,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 33,
               "Title": "GlobalConst.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Global\\GlobalConst.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Global\\GlobalConst.cs",
@@ -735,7 +667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 27,
               "Title": "WeatherForecast.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\WeatherForecast.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\WeatherForecast.cs",
@@ -748,7 +680,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 35,
               "Title": "PermissionFilter.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Filters\\PermissionFilter.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Filters\\PermissionFilter.cs",
@@ -761,7 +693,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 28,
               "Title": "ResultModel.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Models\\ResultModel.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Models\\ResultModel.cs",
@@ -774,7 +706,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 36,
               "Title": "PermissionAttribute.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Filters\\PermissionAttribute.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Filters\\PermissionAttribute.cs",
@@ -787,7 +719,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 37,
               "Title": "StringExtensions.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Extensions\\StringExtensions.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Extensions\\StringExtensions.cs",
@@ -800,7 +732,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 38,
               "Title": "DataTableExtensions.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Extensions\\DataTableExtensions.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Extensions\\DataTableExtensions.cs",
@@ -813,7 +745,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 39,
               "Title": "SysUser.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Entity\\SysUser.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Entity\\SysUser.cs",
@@ -826,7 +758,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 40,
               "Title": "SysRolePerm.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Entity\\SysRolePerm.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Entity\\SysRolePerm.cs",
@@ -839,7 +771,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 41,
               "Title": "SysRoleMenu.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Entity\\SysRoleMenu.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Entity\\SysRoleMenu.cs",
@@ -852,7 +784,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 42,
               "Title": "SysRole.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Entity\\SysRole.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Entity\\SysRole.cs",
@@ -865,7 +797,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 43,
               "Title": "SysMenu.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Entity\\SysMenu.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Entity\\SysMenu.cs",
@@ -878,7 +810,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 44,
               "Title": "RouterDto.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Dto\\Output\\RouterDto.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Dto\\Output\\RouterDto.cs",
@@ -891,7 +823,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 45,
               "Title": "LoginResultDto.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Dto\\Output\\LoginResultDto.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Dto\\Output\\LoginResultDto.cs",
@@ -904,7 +836,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 46,
               "Title": "OperateProcDto.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Dto\\Input\\OperateProcDto.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Dto\\Input\\OperateProcDto.cs",
@@ -917,7 +849,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 47,
               "Title": "MenuQueryDto.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Dto\\Input\\MenuQueryDto.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Dto\\Input\\MenuQueryDto.cs",
@@ -930,7 +862,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 48,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Dto\\Input\\LoginDto.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Dto\\Input\\LoginDto.cs",
@@ -943,7 +875,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 49,
               "Title": "WeatherForecastController.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Controllers\\WeatherForecastController.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Controllers\\WeatherForecastController.cs",
@@ -956,7 +888,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 50,
               "Title": "UserController.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Controllers\\UserController.cs",
@@ -969,7 +901,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 51,
               "Title": "MenuController.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Controllers\\MenuController.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Controllers\\MenuController.cs",
@@ -982,7 +914,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 52,
               "Title": "CommonController.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Controllers\\CommonController.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Controllers\\CommonController.cs",
@@ -995,7 +927,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 53,
               "Title": "BaseController.cs",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Controllers\\BaseController.cs",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Controllers\\BaseController.cs",
@@ -1008,7 +940,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 54,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\appsettings.json",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\appsettings.json",
@@ -1021,7 +953,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 55,
               "Title": "launchSettings.json",
               "DocumentMoniker": "D:\\G\\Projects\\LCAP\\LeadingEndApp\\LeadingApp\\LeadingEndApp.Server\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "LeadingEndApp.Server\\Properties\\launchSettings.json",

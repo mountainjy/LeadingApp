@@ -3,7 +3,7 @@
 <Project>
   <PropertyGroup>
     <_PublishTargetUrl>D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\LeadingEndApp.Server\bin\Release\net9.0\publish\</_PublishTargetUrl>
-    <History>False|2026-06-17T04:16:07.6850996Z||;</History>
+    <History>False|2026-06-17T07:16:36.7182392Z||;False|2026-06-17T15:04:44.0536155+08:00||;False|2026-06-17T15:03:32.9665563+08:00||;False|2026-06-17T14:59:24.2144572+08:00||;False|2026-06-17T14:52:41.3368087+08:00||;False|2026-06-17T14:29:41.2547040+08:00||;False|2026-06-17T14:28:02.5286901+08:00||;False|2026-06-17T14:03:33.8960163+08:00||;False|2026-06-17T13:56:46.5999031+08:00||;False|2026-06-17T12:16:07.6850996+08:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
 </Project>

@@ -1,7 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router'
+// 唯一布局入口，不再引用components下的布局
 import Layout from '@/layout/index.vue'
 
-// 静态路由（无需权限）
+// 静态路由
 export const constantRoutes = [
   {
     path: '/login',
@@ -28,7 +29,6 @@ const router = createRouter({
   routes: constantRoutes
 })
 
-// 重置路由（退出登录使用）
 export function resetRouter() {
   const newRouter = createRouter({
     history: createWebHistory(),

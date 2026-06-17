@@ -115,3 +115,4 @@ D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\LeadingEndApp.Server\obj\Debug\net9.
 D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\LeadingEndApp.Server\obj\Debug\net9.0\LeadingEndApp.Server.pdb
 D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\LeadingEndApp.Server\obj\Debug\net9.0\LeadingEndApp.Server.genruntimeconfig.cache
 D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\LeadingEndApp.Server\obj\Debug\net9.0\ref\LeadingEndApp.Server.dll
+D:\G\Projects\LCAP\LeadingEndApp\LeadingApp\LeadingEndApp.Server\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

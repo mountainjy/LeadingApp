@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LeadingEndApp.Server")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b27c6ff9f0eaafee0e3bcf0d17aec19b4f244ec0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47aa7fde67b619e05a66f2ea2bbb85e6df4cf65e")]
 [assembly: System.Reflection.AssemblyProductAttribute("LeadingEndApp.Server")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LeadingEndApp.Server")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
